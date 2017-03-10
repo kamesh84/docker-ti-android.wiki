@@ -1,6 +1,5 @@
 # Docker for Hybrid Application
-
-Created docker container for building hybrid mobile application
+Docker container for building hybrid mobile application
 
 ## Frameworks or tools
 * Node 0.12.X
